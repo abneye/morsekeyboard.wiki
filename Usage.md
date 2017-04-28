@@ -10,11 +10,11 @@ Enable the Morse Keyboard Switch
 
 The interface consists of four areas.
 
-<img src="../images/interface.png" width="256">
+<img src="images/interface.png" width="256">
 
 The top area shows your input. For example pressing the dot and then dash buttons will display the following.
 
-<img src="../images/interface2.png" width="256">
+<img src="images/interface2.png" width="256">
 
 The left area is the dot input, the right area is the dash input.
 
